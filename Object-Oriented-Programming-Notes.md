@@ -17,19 +17,6 @@
 
 
 
-```
-//array of words
-//prints ford
-cars = ["ford","toyota","ferrari","porche"]
-x = cars[0]
-print(x)
-
-//array of numbers
-// prints 3
-nums = [1,2,3,4,5]
-y = nums[2]
-print (y)
-```
 ### Data types 
 
 ## Java Class Structure 

@@ -8,7 +8,7 @@
 example: 
 * you define a class "Student" with attributes such as name, grade, school and methods study(), code(), exercise()
 * now you can create object instances of the class that are specific students -- these objects will have these same attributes and methods
-
+* insert code snippet later
 ## Java vs. Python: The main differences 
 | in Python     | content |in  Java |
 | ----------- | ----------- | ----------- |

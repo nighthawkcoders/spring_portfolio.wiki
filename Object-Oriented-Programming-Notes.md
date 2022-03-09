@@ -1,7 +1,12 @@
 ## How to create a simple Java Class 
 
 ## The basics of OOP (object-oriented programming)
-
+* OOP uses classes, objects, & methods to break down a bigger problem
+* makes things more efficient since we can "reuse" class attributes & methods through inheritance
+* a class gives the basic structure & we create objects that are instances of this class
+example: 
+* you define a class "Student" with attributes such as name, grade, school and methods study(), code(), exercise()
+* now you can create object instances of the class that are specific students -- these objects will have these same attributes and methods
 
 ## Java vs. Python: The main differences 
 | in Python     | content |in  Java |

@@ -24,6 +24,9 @@ class Entry {
 
 }
 ```
+* three fields name and address and phone which must contain String values;
+* a constructor that specifies how these fields are initialized when an Entry object is constructed; and
+* three methods getName, getAddress, and getPhone that define accessors for extracting the corresponding fields from an Entry.
 
 ## The basics of OOP (object-oriented programming)
 * OOP uses classes, objects, & methods to break down a bigger problem
@@ -49,6 +52,24 @@ class Entry {
 
 
 ### Data types 
+* Data types are easy ways to hold values for what you are trying to store. Data types are broken up into primitive data types and Non-primitive types (which are more complex and go more in-depth). In the example below we have a few examples of some primitive data types which hold/store some values. Using the main method, we are calling these data types and printing them to the console. 
+```
+public class Main {
+  public static void main(String[] args) {
+    int myNum = 5;               // integer (whole number)
+    float myFloatNum = 5.99f;    // floating point number
+    char myLetter = 'D';         // character
+    boolean myBool = true;       // boolean
+    String myText = "Hello";     // String    
+    System.out.println(myNum);
+    System.out.println(myFloatNum);
+    System.out.println(myLetter);
+    System.out.println(myBool);
+    System.out.println(myText);
+  }
+}
+
+```
 
 ## Java Class Structure 
 ### Calling a java Class 

@@ -1,4 +1,29 @@
 ## How to create a simple Java Class 
+* Every Java program consists of a collection of classes. 
+* A class is a template for creating a particular form of an object. Each object created by the template contains the same members, each of which is either a field (which can hold a value) or a method. 
+* A method is an operation on the fields of the object and any values that are passed as arguments to the method. The objects created by a particular class template are called the instances or objects of that class. The methods are statements that return an output which then gives back the result to the caller. In this case, Entry is the caller and we are creating a constructor that holds the fields that we created. 
+```
+class Entry {
+
+  /* fields */ 
+  String name;	
+  String address;
+  String phone;
+
+  /* constructor */
+  Entry(String n, String a, String p) {
+    this.name = n;
+    this.address = a;
+    this.phone = p;
+  }	 	 
+
+  /* accessors */
+  String getName() { return this.name; }
+  String getAddress() { return this.address; }
+  String getPhone() { return this.phone; }
+
+}
+```
 
 ## The basics of OOP (object-oriented programming)
 * OOP uses classes, objects, & methods to break down a bigger problem

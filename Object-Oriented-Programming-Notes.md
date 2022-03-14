@@ -107,4 +107,135 @@ public class Main {
 ```
 
 ## Java Class Structure 
+```
+//Initialize class
+public class myClass {
+
+ //Initialize variables
+ private String myString;
+ private int myInt;
+
+ //constructor
+ public myClass(String myString, int myInt) {
+  this.myString = myString;
+  this.myInt = myInt;
+ }
+
+ //methods
+ public int add(int value) {
+  int output = myInt + value;
+  return output;
+ } 
+
+ //Getters
+ public String getMyString() {
+  return this.myString;
+ }
+
+ public int getMyInt() {
+  return this.myInt;
+ }
+
+ //Setters
+ public void setMyString(String newString) {
+  this.myString = newString;
+ }
+
+ public void setMyInt(int newInt) {
+  this.myInt = newInt;
+ }
+}
+```
+
+Notes:
+```
+public class myClass {
+```
+- Class name must be the same as file name
+
+```
+ //Initialize variables
+ private String myString;
+ private int myInt;
+```
+- Private variables cannot be called outside of the class, similar to how variables in a python funciton can only be called within the function
+- Must specify variable type
+- Do not assign values to variables here
+
+```
+ //constructor
+ public myClass(String myString, int myInt) {
+  this.myString = myString;
+  this.myInt = myInt;
+ }
+```
+- Constructor is how an object is created from a class
+- Parameters must have data/class types declared, otherwise they are identical to python
+- this. refers to class variable
+
+```
+ //methods
+ public int add(int value) {
+  int output = myInt + value;
+  return output;
+ } 
+```
+- Methods are class functions
+- Methods can use class variables by using this.(variable name)
+- Must specify output variable type, if there is no return use void
+
+```
+ //Getters
+ public String getMyString() {
+  return this.myString;
+ }
+
+ public int getMyInt() {
+  return this.myInt;
+ }
+```
+- Getters enable the ability to call a class variable outside the class
+- If a private variable is to be called outside of the class, a getter must be used
+- Match data type to data type of the private variable used
+
+```
+ //Setters
+ public void setMyString(String newString) {
+  this.myString = newString;
+ }
+
+ public void setMyInt(int newInt) {
+  this.myInt = newInt;
+ }
+```
+- Setters change class variables
+- Setters are void because there is no return
 ### Calling a java Class 
+```
+myClass test = new myClass("test", 18);
+
+test.add(2);
+
+System.out.println(test.getMyString());
+
+test.setMyString("new test");
+```
+
+Notes:
+```
+myClass test = new myClass("test", 18);
+```
+- Instead of declaring test as a variable type, declare it as the class
+- myClass("test", 18); uses the constructor to initialize the class
+- new creates a new instance of the class
+
+```
+test.add(2);
+
+System.out.println(test.getMyString());
+
+test.setMyString("new test");
+```
+- Use object name.method(parameter) to call a method
+- When calling an object's method, data type does not need to be specified, it is already specified when method was created in class
+

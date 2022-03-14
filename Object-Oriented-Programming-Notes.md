@@ -33,11 +33,46 @@ class Entry {
 * makes things more efficient since we can "reuse" class attributes & methods through inheritance
 * a class gives the basic blueprint structure for objects
 * objects are instances of this class that share the same attributes and methods
-* ex: class is car & an object is BMW
+* ex: if there is a class car, an object could be a BMW
 ### Example
-* you define a class "Student" with attributes such as name, grade, school and methods study(), code(), exercise()
+* you define a class "Student" with attributes such as name, grade, school and methods study() and exercise()
 * now you can create object instances of the class that are specific students -- these objects will have these same attributes and methods
-* insert code snippet later
+```
+class Student {
+
+     /* fields */
+     String name;
+     int grade;
+     String school;
+     
+     /* constructor */
+     Entry(String n, int g, String s) {
+         this.name = n;
+         this.grade= g;
+         this.school= s;
+      }	 	 
+
+     /* accessors */
+     String getName() { return this.name; }
+     int getGrade() { return this.grade; }
+     String getSchool() { return this.school; }
+
+    /*defining methods (example methods shown are 'void' type, so they don't return a value)*/
+    public void study() { System.out.println("study") }
+    public void exercise() { System.out.println("exercise") }
+}
+```
+```
+public class Main {
+  public static void main(String[] args) {
+     /* initializing an object */
+     Student steve = new Student("Steve", 9, "Del Norte");
+ 
+     /* calling a method */
+     steve.study();
+  }
+}
+```
 ## Java vs. Python: The main differences 
 | in Python     | content |in  Java |
 | ----------- | ----------- | ----------- |
